@@ -1,4 +1,4 @@
-"""Touch-driven cat sprite demo using micropython-graphics and ili9341_xpt2046.
+"""Touch-driven cat sprite demo using micropython-ugraphics and ili9341_xpt2046.
 
 This example is the direct successor of the old CYDGUI reference:
 - uses a real sprite sheet from examples/assets
@@ -25,10 +25,10 @@ from ili9341_xpt2046.display.display import Display, color565
 from ili9341_xpt2046.display.drivers.ili9341 import ILI9341Driver
 from ili9341_xpt2046.input.xpt2046 import XPT2046Touch
 
-from graphics.animation.animation import Animation, AnimationMode
-from graphics.sprites.sprite import Sprite
-from graphics.sprites.spriteatlas import SpriteAtlas
-from graphics.sprites.spritesheet import SpriteSheet
+from ugraphics.animation.animation import Animation, AnimationMode
+from ugraphics.sprites.sprite import Sprite
+from ugraphics.sprites.spriteatlas import SpriteAtlas
+from ugraphics.sprites.spritesheet import SpriteSheet
 
 
 SPEED = 0.5

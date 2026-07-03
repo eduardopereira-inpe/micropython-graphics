@@ -1,4 +1,4 @@
-"""Minimal scene loop example for micropython-graphics.
+"""Minimal scene loop example for micropython-ugraphics.
 
 The display object is expected to expose:
 - clear(color)
@@ -7,13 +7,13 @@ The display object is expected to expose:
 
 import time
 
-from graphics.animation.animation import Animation
-from graphics.backgrounds.solid import SolidBackground
-from graphics.scene.scene import Scene
-from graphics.scene.scene_manager import SceneManager
-from graphics.sprites.sprite import Sprite
-from graphics.sprites.spriteatlas import SpriteAtlas
-from graphics.sprites.spritesheet import SpriteSheet
+from ugraphics.animation.animation import Animation
+from ugraphics.backgrounds.solid import SolidBackground
+from ugraphics.scene.scene import Scene
+from ugraphics.scene.scene_manager import SceneManager
+from ugraphics.sprites.sprite import Sprite
+from ugraphics.sprites.spriteatlas import SpriteAtlas
+from ugraphics.sprites.spritesheet import SpriteSheet
 
 
 def ticks_ms():

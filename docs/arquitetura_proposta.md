@@ -1,10 +1,10 @@
 # Arquitetura Proposta do Repositorio
 
 ```text
-micropython-graphics/
+micropython-ugraphics/
 |
 |- src/
-|  |- graphics/
+|  |- ugraphics/
 |     |- core/
 |     |  |- drawable.py
 |     |  |- transform.py

@@ -1,8 +1,8 @@
-"""Complete micropython-graphics demo using micropython-ili9341-xpt2046.
+"""Complete micropython-ugraphics demo using micropython-ili9341-xpt2046.
 
 This example shows:
 - Real ILI9341 display initialization via SPI
-- Scene + layer + animated sprite from micropython-graphics
+- Scene + layer + animated sprite from micropython-ugraphics
 - Runtime-generated RGB565 sprite sheet (no external assets needed)
 
 Adjust pin mapping for your board before running.
@@ -14,13 +14,13 @@ from time import sleep_ms, ticks_ms
 from ili9341_xpt2046.display.display import Display, color565
 from ili9341_xpt2046.display.drivers.ili9341 import ILI9341Driver
 
-from graphics.animation.animation import Animation
-from graphics.backgrounds.solid import SolidBackground
-from graphics.scene.scene import Scene
-from graphics.scene.scene_manager import SceneManager
-from graphics.sprites.sprite import Sprite
-from graphics.sprites.spriteatlas import SpriteAtlas
-from graphics.sprites.spritesheet import SpriteSheet
+from ugraphics.animation.animation import Animation
+from ugraphics.backgrounds.solid import SolidBackground
+from ugraphics.scene.scene import Scene
+from ugraphics.scene.scene_manager import SceneManager
+from ugraphics.sprites.sprite import Sprite
+from ugraphics.sprites.spriteatlas import SpriteAtlas
+from ugraphics.sprites.spritesheet import SpriteSheet
 
 
 # Pin map example for CYD/ESP32-style wiring.

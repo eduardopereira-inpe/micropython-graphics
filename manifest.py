@@ -1,7 +1,7 @@
 metadata(
     version="0.1.0",
-    description="micropython-graphics hardware-agnostic engine",
+    description="micropython-ugraphics hardware-agnostic engine",
     license="MIT",
 )
 
-package("graphics", base_path="src")
+package("ugraphics", base_path="src")

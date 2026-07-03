@@ -1,4 +1,4 @@
-# Diagnostico de Migracao para micropython-graphics
+# Diagnostico de Migracao para micropython-ugraphics
 
 ## Escopo analisado
 Leitura integral de:

@@ -1,4 +1,4 @@
-# Mapeamento de Classes: CYDGUI -> micropython-graphics
+# Mapeamento de Classes: CYDGUI -> micropython-ugraphics
 
 | Classe Atual | Novo Modulo | Justificativa |
 |---|---|---|

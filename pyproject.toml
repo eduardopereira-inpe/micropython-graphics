@@ -3,14 +3,14 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "micropython-graphics"
+name = "micropython-ugraphics"
 version = "0.1.0"
 description = "Hardware-agnostic graphics engine for MicroPython"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.8"
 authors = [
-  {name = "micropython-graphics contributors"}
+  {name = "micropython-ugraphics contributors"}
 ]
 keywords = ["micropython", "graphics", "sprites", "animation", "embedded"]
 classifiers = [
@@ -24,4 +24,4 @@ include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["graphics*"]
+include = ["ugraphics*"]
